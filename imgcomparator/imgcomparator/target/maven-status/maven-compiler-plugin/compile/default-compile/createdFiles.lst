@@ -1,0 +1,16 @@
+controllers\ComparisonController.class
+algorithms\HistogramComparator.class
+algorithms\PixelBasedComparator.class
+controllers\WelcomeController.class
+algorithms\ImageComparator.class
+utils\ImageUtils.class
+corepackage\ImageLoader.class
+module-info.class
+corepackage\ImageSaver.class
+utils\MathUtils.class
+com\imgcomparator\App.class
+corepackage\MyImage.class
+utils\ImageResizer.class
+utils\SceneManager.class
+utils\ImageConverter.class
+utils\SceneManager$SceneType.class

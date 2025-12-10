@@ -1,0 +1,41 @@
+/* Minimal & professional palette */
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    -fx-base: #FFFFFF;
+    -fx-background: #FFFFFF;
+    -fx-text-base-color: #111827;
+}
+
+.background {
+    -fx-background-color: #F6F7FB;
+}
+
+.label {
+    -fx-text-fill: #111827;
+}
+
+.header {
+    -fx-text-fill: white;
+}
+
+.button {
+    -fx-background-color: #556EE6;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 8 14 8 14;
+}
+
+.button.secondary {
+    -fx-background-color: #4CAF50;
+}
+
+.button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+.small-muted {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6B7280;
+}
